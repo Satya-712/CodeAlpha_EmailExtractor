@@ -1,0 +1,23 @@
+Hello everyone,
+
+Contact us at support@codealpha.tech
+
+My email is nani@gmail.com
+
+Project Manager:
+manager@company.com
+
+Student:
+satya123@gmail.com
+
+Duplicate:
+nani@gmail.com
+
+Another Email:
+hello.world@yahoo.com
+
+Random Text
+
+admin@test.org
+
+developer@python.dev
